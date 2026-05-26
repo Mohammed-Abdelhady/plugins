@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hyperflow — Premium multi-agent orchestration for Codex, Claude Code, OpenCode &amp; Antigravity</title>
+  <meta name="description" content="Premium multi-agent orchestration for Codex, Claude Code, OpenCode & Antigravity. Thinking models plan and review every step, fast workers execute in parallel, effort is sized to each task, and learnings persist in local, per-project memory — carried across sessions, never uploaded, never mixed across repos." />
+  <link rel="canonical" href="https://mohammed-abdelhady.github.io/hyperflow/" />
+  <meta name="theme-color" content="#14110C" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Hyperflow" />
+  <meta property="og:title" content="Hyperflow — premium multi-agent orchestration that reviews every step and remembers across sessions" />
+  <meta property="og:description" content="Thinking models plan and review every step, fast workers execute in parallel, effort is sized to each task, and learnings persist in local, per-project memory — carried across sessions." />
+  <meta property="og:url" content="https://mohammed-abdelhady.github.io/hyperflow/" />
+  <meta property="og:image" content="https://mohammed-abdelhady.github.io/hyperflow/assets/hero.svg" />
+  <meta property="og:image:alt" content="Hyperflow — the chain: amplify, spec, scope, dispatch, audit, deploy" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hyperflow — premium multi-agent orchestration" />
+  <meta name="twitter:description" content="Reviews every step. Sizes effort to the task. Remembers across sessions — local, per-project memory, never uploaded." />
+  <meta name="twitter:image" content="https://mohammed-abdelhady.github.io/hyperflow/assets/hero.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/brutalist.css" />
+</head>
+
+<body>
+
+  <a href="#hero" class="skip-link">Skip to content</a>
+
+  <!-- ── Nav ─────────────────────────────────────────────────────────── -->
+  <nav aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-wordmark">Hyperflow</a>
+      <ul class="nav-links" role="list">
+        <li><a href="#chain">Chain</a></li>
+        <li><a href="#tiers">Tiers</a></li>
+        <li><a href="#sub-phases">Sub-phases</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#memory">Memory</a></li>
+        <li><a href="#layers">Layers</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/Mohammed-Abdelhady/hyperflow" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── Hero ─────────────────────────────────────────────────────────── -->
+  <section id="hero" aria-labelledby="hero-heading">
+    <div class="container">
+      <div class="hero-inner">
+        <p class="hero-eyebrow">Codex &nbsp;·&nbsp; Claude Code &nbsp;·&nbsp; OpenCode &nbsp;·&nbsp; Antigravity</p>
+
+        <h1 class="hero-wordmark" id="hero-heading">Hyper<em>flow</em></h1>
+
+        <p class="hero-positioning">
+          Premium orchestration that reviews every step, sizes effort to the task, and learns as it works.
+          Thinking models plan and review; fast workers execute in parallel.
+          Learnings persist in local, per-project memory &mdash; carried into every future session, never uploaded, never mixed across repos.
+        </p>
+
+        <div class="hero-ctas">
+          <!-- Primary CTA — install command with copy button -->
+          <div class="cta-primary" role="group" aria-label="Primary install command">
+            <code id="hero-cmd">curl -fsSL https://raw.githubusercontent.com/Mohammed-Abdelhady/hyperflow/main/install.sh | bash</code>
+            <button
+              class="copy-btn"
+              aria-label="Copy install command to clipboard"
+              onclick="copyCmd('hero-cmd', this)"
+            >copy</button>
+          </div>
+
+          <a
+            href="https://github.com/Mohammed-Abdelhady/hyperflow"
+            class="cta-secondary"
+            target="_blank"
+            rel="noopener"
+            aria-label="View Hyperflow on GitHub (opens in new tab)"
+          >GitHub &rarr;</a>
+        </div>
+
+        <p class="hero-chain-hint">
+          amplify &nbsp;&#x2192;&nbsp; spec &nbsp;&#x2192;&nbsp; scope &nbsp;&#x2192;&nbsp; dispatch &nbsp;&#x2192;&nbsp; audit &nbsp;&#x2192;&nbsp; deploy
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <hr />
+
+  <!-- ── The Chain ─────────────────────────────────────────────────────── -->
+  <section id="chain" aria-labelledby="chain-heading">
+    <div class="container">
+      <p class="section-label">The chain</p>
+      <h2 id="chain-heading">Start anywhere. Auto-advance forward.</h2>
+      <p>
+        Chain-starting skills auto-advance through the rest of the chain. Skip to any entry point — the orchestrator picks up and runs forward.
+      </p>
+
+      <div class="chain-diagram" role="img" aria-label="Chain flow: amplify (front door) hands off to spec (thinking-tier), which auto-chains to scope (thinking-tier) and dispatch (worker-tier), with audit and deploy gates at the end">
+        <div class="chain-svg-wrap">
+          <svg viewBox="0 0 960 300" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;" font-family="Hanken Grotesk,sans-serif">
+            <!-- ─────────── Thinking-tier bracket ─────────── -->
+            <text x="479" y="20" font-size="10.5" letter-spacing="0.18em" fill="#7C3AED" text-anchor="middle">THINKING TIER</text>
+            <text x="479" y="34" font-size="9" fill="#6B6456" text-anchor="middle">orchestrates every phase · triages the task · reviews every output</text>
+            <path d="M40 52 V46 H918 V52" stroke="#7C3AED" stroke-width="1.25" stroke-opacity="0.5" />
+            <line x1="479" y1="46" x2="479" y2="40" stroke="#7C3AED" stroke-width="1.25" stroke-opacity="0.5" />
+
+            <!-- ─────────── Node row (w=128 h=76 y=72; x: 40,190,340,490,640,790) ─────────── -->
+            <!-- amplify · front door -->
+            <rect x="40" y="72" width="128" height="76" rx="6" fill="#FBFAF4" stroke="#14110C" />
+            <rect x="40" y="72" width="128" height="4" rx="2" fill="#7C3AED" />
+            <text x="104" y="100" font-family="JetBrains Mono,monospace" font-size="14" fill="#14110C" text-anchor="middle">amplify</text>
+            <text x="104" y="114" font-size="8" letter-spacing="0.1em" fill="#7C3AED" text-anchor="middle">FRONT DOOR</text>
+            <line x1="56" y1="122" x2="152" y2="122" stroke="#C9C2AE" stroke-width="1" />
+            <text x="104" y="137" font-size="9" fill="#6B6456" text-anchor="middle">sharpen the ask</text>
+
+            <!-- spec · thinking -->
+            <rect x="190" y="72" width="128" height="76" rx="6" fill="#FBFAF4" stroke="#14110C" />
+            <rect x="190" y="72" width="128" height="4" rx="2" fill="#7C3AED" />
+            <text x="254" y="100" font-family="JetBrains Mono,monospace" font-size="14" fill="#14110C" text-anchor="middle">spec</text>
+            <text x="254" y="114" font-size="8" letter-spacing="0.1em" fill="#7C3AED" text-anchor="middle">THINKING</text>
+            <line x1="206" y1="122" x2="302" y2="122" stroke="#C9C2AE" stroke-width="1" />
+            <text x="254" y="137" font-size="9" fill="#6B6456" text-anchor="middle">design + approval</text>
+
+            <!-- scope · thinking -->
+            <rect x="340" y="72" width="128" height="76" rx="6" fill="#FBFAF4" stroke="#14110C" />
+            <rect x="340" y="72" width="128" height="4" rx="2" fill="#7C3AED" />
+            <text x="404" y="100" font-family="JetBrains Mono,monospace" font-size="14" fill="#14110C" text-anchor="middle">scope</text>
+            <text x="404" y="114" font-size="8" letter-spacing="0.1em" fill="#7C3AED" text-anchor="middle">THINKING</text>
+            <line x1="356" y1="122" x2="452" y2="122" stroke="#C9C2AE" stroke-width="1" />
+            <text x="404" y="137" font-size="9" fill="#6B6456" text-anchor="middle">decompose → task file</text>
+
+            <!-- dispatch · worker -->
+            <rect x="490" y="72" width="128" height="76" rx="6" fill="#FBFAF4" stroke="#14110C" />
+            <rect x="490" y="72" width="128" height="4" rx="2" fill="#14B8A6" />
+            <text x="554" y="100" font-family="JetBrains Mono,monospace" font-size="14" fill="#14110C" text-anchor="middle">dispatch</text>
+            <text x="554" y="114" font-size="8" letter-spacing="0.1em" fill="#14B8A6" text-anchor="middle">WORKER · ENDPOINT</text>
+            <line x1="506" y1="122" x2="602" y2="122" stroke="#C9C2AE" stroke-width="1" />
+            <text x="554" y="137" font-size="9" fill="#6B6456" text-anchor="middle">parallel build + review</text>
+
+            <!-- audit · gate -->
+            <rect x="640" y="72" width="128" height="76" rx="6" fill="#ECE7D7" stroke="#14110C" stroke-dasharray="4 3" />
+            <text x="704" y="100" font-family="JetBrains Mono,monospace" font-size="14" fill="#14110C" text-anchor="middle">audit</text>
+            <text x="704" y="114" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">GATE</text>
+            <line x1="656" y1="122" x2="752" y2="122" stroke="#C9C2AE" stroke-width="1" />
+            <text x="704" y="137" font-size="9" fill="#6B6456" text-anchor="middle">L1–L5 review</text>
+
+            <!-- deploy · gate -->
+            <rect x="790" y="72" width="128" height="76" rx="6" fill="#ECE7D7" stroke="#14110C" stroke-dasharray="4 3" />
+            <text x="854" y="100" font-family="JetBrains Mono,monospace" font-size="14" fill="#14110C" text-anchor="middle">deploy</text>
+            <text x="854" y="114" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">GATE</text>
+            <line x1="806" y1="122" x2="902" y2="122" stroke="#C9C2AE" stroke-width="1" />
+            <text x="854" y="137" font-size="9" fill="#6B6456" text-anchor="middle">pre-push gates + ship</text>
+
+            <!-- ─────────── Connectors (node mid y=110) ─────────── -->
+            <line x1="170" y1="110" x2="186" y2="110" stroke="#7C3AED" stroke-width="1.5" />
+            <polygon points="186,106.5 192,110 186,113.5" fill="#7C3AED" />
+            <text x="179" y="103" font-size="7" fill="#7C3AED" text-anchor="middle">hands off</text>
+
+            <line x1="320" y1="110" x2="336" y2="110" stroke="#7C3AED" stroke-width="1.5" />
+            <polygon points="336,106.5 342,110 336,113.5" fill="#7C3AED" />
+            <text x="329" y="103" font-size="7.5" fill="#7C3AED" text-anchor="middle">auto</text>
+
+            <line x1="470" y1="110" x2="486" y2="110" stroke="#7C3AED" stroke-width="1.5" />
+            <polygon points="486,106.5 492,110 486,113.5" fill="#7C3AED" />
+            <text x="479" y="103" font-size="7.5" fill="#7C3AED" text-anchor="middle">auto</text>
+
+            <line x1="620" y1="110" x2="636" y2="110" stroke="#14110C" stroke-width="1.25" />
+            <polygon points="636,106.5 642,110 636,113.5" fill="#14110C" />
+
+            <line x1="770" y1="110" x2="786" y2="110" stroke="#14110C" stroke-width="1.25" />
+            <polygon points="786,106.5 792,110 786,113.5" fill="#14110C" />
+
+            <!-- ─────────── Entry-point markers ─────────── -->
+            <text x="104" y="164" font-size="8" fill="#7C3AED" text-anchor="middle" font-weight="700">▸ start from a rough idea</text>
+            <text x="254" y="164" font-size="8" fill="#7C3AED" text-anchor="middle">▸ or here</text>
+            <text x="404" y="164" font-size="8" fill="#7C3AED" text-anchor="middle">▸ or here</text>
+            <text x="554" y="164" font-size="8" fill="#14B8A6" text-anchor="middle">▸ or here</text>
+
+            <!-- auto-chain span under spec → dispatch -->
+            <path d="M190 176 V182 H618 V176" stroke="#7C3AED" stroke-width="1" stroke-opacity="0.45" />
+            <line x1="404" y1="182" x2="404" y2="187" stroke="#7C3AED" stroke-width="1" stroke-opacity="0.45" />
+            <text x="404" y="200" font-size="8.5" fill="#7C3AED" text-anchor="middle" opacity="0.9">auto-chains forward — spec → scope → dispatch</text>
+
+            <!-- gates span under audit + deploy -->
+            <path d="M640 176 V182 H918 V176" stroke="#6B6456" stroke-width="1" stroke-opacity="0.5" />
+            <line x1="779" y1="182" x2="779" y2="187" stroke="#6B6456" stroke-width="1" stroke-opacity="0.5" />
+            <text x="779" y="200" font-size="8.5" fill="#6B6456" text-anchor="middle">gates fire after dispatch — batched into one ask</text>
+
+            <!-- ─────────── Worker-tier bracket ─────────── -->
+            <path d="M40 220 V226 H918 V220" stroke="#14B8A6" stroke-width="1.25" stroke-opacity="0.5" />
+            <line x1="479" y1="226" x2="479" y2="232" stroke="#14B8A6" stroke-width="1.25" stroke-opacity="0.5" />
+            <text x="479" y="248" font-size="10.5" letter-spacing="0.18em" fill="#14B8A6" text-anchor="middle">WORKER TIER</text>
+            <text x="479" y="262" font-size="9" fill="#6B6456" text-anchor="middle">executes in parallel — persona-stitched per task</text>
+
+            <!-- ─────────── Review-pair layer ─────────── -->
+            <rect x="40" y="276" width="878" height="20" rx="4" fill="#ECE7D7" stroke="#C9C2AE" stroke-dasharray="3 3" />
+            <text x="479" y="290" font-size="8.5" fill="#6B6456" text-anchor="middle">every step dispatches a Worker → Reviewer pair · no output reaches the next step unreviewed</text>
+          </svg>
+        </div>
+      </div>
+
+      <p class="chain-caption">
+        Start with a rough idea: <code>amplify</code> rewrites it into the strongest prompt, then hands off into the chain. <code>spec</code> &rarr; <code>scope</code> &rarr; <code>dispatch</code> auto-chains — enter at <code>spec</code> for design-first work, at <code>scope</code> when the approach is clear, at <code>dispatch</code> when a task file already exists. <code>audit</code> and <code>deploy</code> gates fire at the end, batched into one ask. (<code>scaffold</code> is a one-time project setup, run once per repo.)
+      </p>
+    </div>
+  </section>
+
+  <hr style="margin-top: var(--section-gap);" />
+
+  <!-- ── Thinking / Worker split ──────────────────────────────────────── -->
+  <section id="tiers" aria-labelledby="tiers-heading">
+    <div class="container">
+      <p class="section-label">The thinking / worker split</p>
+      <h2 id="tiers-heading">The whole product in one idea.</h2>
+      <p>
+        Expensive thinking models handle what they're best at: planning, questioning, and reviewing. Fast worker models handle what they're best at: writing code. The split is structural — not a setting.
+      </p>
+
+      <div class="tiers-grid">
+        <!-- Thinking card -->
+        <div class="tier-card">
+          <div class="tier-accent-bar" style="background:#7C3AED;"></div>
+          <div class="tier-title">Thinking tier</div>
+          <div class="tier-models mono">Opus 4.7 &nbsp;·&nbsp; Gemini 3 Pro</div>
+          <p class="tier-desc">Orchestrates the chain. Triages every task. Asks clarifying questions — after reading the code, never before. Reviews every worker output. Runs the final integration pass over the cumulative diff.</p>
+          <div class="tier-roles">
+            <span class="tier-role-chip">Orchestrator</span>
+            <span class="tier-role-chip">Triage</span>
+            <span class="tier-role-chip">Reviewer</span>
+            <span class="tier-role-chip">Debugger</span>
+            <span class="tier-role-chip">Analyst</span>
+            <span class="tier-role-chip">Planner</span>
+          </div>
+        </div>
+        <!-- Worker card -->
+        <div class="tier-card">
+          <div class="tier-accent-bar" style="background:#14B8A6;"></div>
+          <div class="tier-title">Worker tier</div>
+          <div class="tier-models mono">Sonnet 4.6 &nbsp;·&nbsp; Gemini 3.5 Flash</div>
+          <p class="tier-desc">Executes the tasks. Searches, writes, implements — in parallel wherever tasks are independent. Each worker receives a stitched persona block — expert-level guidance for the exact work in front of it.</p>
+          <div class="tier-roles">
+            <span class="tier-role-chip">Implementer</span>
+            <span class="tier-role-chip">Searcher</span>
+            <span class="tier-role-chip">Writer</span>
+            <span class="tier-role-chip">Composer</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Worker → Reviewer pairing diagram -->
+      <div class="pairing-row">
+        <div class="pairing-inner">
+          <p class="pairing-label">Every step, without exception</p>
+          <div class="pair-svg-wrap" role="img" aria-label="Worker arrow to Reviewer: worker executes, reviewer validates — every step dispatches this pair">
+            <svg viewBox="0 0 640 72" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;height:auto;">
+              <!-- Worker node -->
+              <rect x="0" y="16" width="140" height="40" rx="4" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.55" />
+              <text x="22" y="34" font-family="Hanken Grotesk,sans-serif" font-size="10" font-weight="600" fill="#14B8A6" letter-spacing="0.06em">WORKER</text>
+              <text x="22" y="49" font-family="Hanken Grotesk,sans-serif" font-size="10" fill="#6B6456">Sonnet / Flash</text>
+
+              <!-- Arrow -->
+              <line x1="142" y1="36" x2="210" y2="36" stroke="#14110C" stroke-width="1" />
+              <polygon points="210,32 218,36 210,40" fill="#14110C" />
+              <text x="179" y="28" font-family="Hanken Grotesk,sans-serif" font-size="9" fill="#6B6456" text-anchor="middle">output</text>
+
+              <!-- Reviewer node -->
+              <rect x="220" y="16" width="160" height="40" rx="4" fill="#FBFAF4" stroke="#7C3AED" stroke-opacity="0.55" />
+              <text x="242" y="34" font-family="Hanken Grotesk,sans-serif" font-size="10" font-weight="600" fill="#7C3AED" letter-spacing="0.06em">REVIEWER</text>
+              <text x="242" y="49" font-family="Hanken Grotesk,sans-serif" font-size="10" fill="#6B6456">Opus / Gemini Pro</text>
+
+              <!-- Thinking badge + label -->
+              <text x="400" y="40" font-family="Hanken Grotesk,sans-serif" font-size="10" fill="#6B6456">&#x2190; thinking-tier; validates, scores, blocks bad output</text>
+            </svg>
+          </div>
+          <p style="font-size:0.8125rem;color:var(--text-secondary);margin-top:0.75rem;max-width:none;">
+            Per-batch Sonnet reviewers do L1&ndash;L2 spot-checks. The final integration reviewer (Opus) runs over the cumulative diff. Every non-trivial phase also decomposes into named sub-phases, each with its own Sonnet reviewer — so review happens at every granularity.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr style="margin-top: var(--section-gap);" />
+
+  <!-- ── Worker → Reviewer pairing ───────────────────────────────────────── -->
+  <section id="worker-reviewer" aria-labelledby="wr-heading">
+    <div class="container">
+      <p class="section-label">The core loop</p>
+      <h2 id="wr-heading">Every worker output reviewed by a thinking-tier model. No exceptions.</h2>
+      <p>
+        Independent sub-tasks fan out in parallel — three files with no shared state means three workers in one batch. Each parallel worker feeds its own thinking-tier reviewer before the batch advances. Reviews collapse synchronously at the end of each batch; no output reaches the next batch unreviewed.
+      </p>
+
+      <div class="wr-diagram-wrap" role="img" aria-label="Parallel worker fan-out: three worker nodes (teal) running simultaneously, each with an arrow to its own reviewer node (purple), all feeding into a batch synthesis step">
+        <div class="wr-svg-wrap">
+          <svg viewBox="0 0 860 292" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;" font-family="Hanken Grotesk,sans-serif">
+
+            <!-- ── Left: Orchestrator ── -->
+            <rect x="0" y="104" width="130" height="52" rx="6" fill="#FBFAF4" stroke="#14110C" />
+            <rect x="0" y="104" width="130" height="3" rx="1.5" fill="#7C3AED" />
+            <text x="65" y="128" font-family="JetBrains Mono,monospace" font-size="11.5" fill="#14110C" text-anchor="middle">Orchestrator</text>
+            <text x="65" y="143" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">THINKING TIER</text>
+
+            <!-- dispatch fan-out lines -->
+            <line x1="130" y1="130" x2="158" y2="100" stroke="#14110C" stroke-width="1" />
+            <line x1="130" y1="130" x2="158" y2="130" stroke="#14110C" stroke-width="1" />
+            <line x1="130" y1="130" x2="158" y2="160" stroke="#14110C" stroke-width="1" />
+            <text x="144" y="90" font-size="7.5" fill="#6B6456" text-anchor="middle">parallel</text>
+
+            <!-- ── Workers (3) ── -->
+            <!-- Worker 1 -->
+            <rect x="160" y="74" width="130" height="52" rx="6" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.6" />
+            <rect x="160" y="74" width="130" height="3" rx="1.5" fill="#14B8A6" />
+            <text x="225" y="99" font-family="JetBrains Mono,monospace" font-size="11.5" fill="#14110C" text-anchor="middle">Worker 1</text>
+            <text x="225" y="114" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">IMPLEMENTER</text>
+
+            <!-- Worker 2 -->
+            <rect x="160" y="104" width="130" height="52" rx="6" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.6" />
+            <rect x="160" y="104" width="130" height="3" rx="1.5" fill="#14B8A6" />
+            <text x="225" y="129" font-family="JetBrains Mono,monospace" font-size="11.5" fill="#14110C" text-anchor="middle">Worker 2</text>
+            <text x="225" y="144" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">SEARCHER</text>
+
+            <!-- Worker 3 -->
+            <rect x="160" y="134" width="130" height="52" rx="6" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.6" />
+            <rect x="160" y="134" width="130" height="3" rx="1.5" fill="#14B8A6" />
+            <text x="225" y="159" font-family="JetBrains Mono,monospace" font-size="11.5" fill="#14110C" text-anchor="middle">Worker 3</text>
+            <text x="225" y="174" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">WRITER</text>
+
+            <!-- worker → reviewer arrows -->
+            <line x1="290" y1="100" x2="378" y2="100" stroke="#14110C" stroke-width="1" />
+            <polygon points="378,96.5 384,100 378,103.5" fill="#14110C" />
+            <line x1="290" y1="130" x2="378" y2="130" stroke="#14110C" stroke-width="1" />
+            <polygon points="378,126.5 384,130 378,133.5" fill="#14110C" />
+            <line x1="290" y1="160" x2="378" y2="160" stroke="#14110C" stroke-width="1" />
+            <polygon points="378,156.5 384,160 378,163.5" fill="#14110C" />
+
+            <!-- ── Reviewers (3) ── -->
+            <!-- Reviewer 1 -->
+            <rect x="386" y="74" width="145" height="52" rx="6" fill="#FBFAF4" stroke="#7C3AED" stroke-opacity="0.6" />
+            <rect x="386" y="74" width="145" height="3" rx="1.5" fill="#7C3AED" />
+            <text x="458" y="99" font-family="JetBrains Mono,monospace" font-size="11.5" fill="#14110C" text-anchor="middle">Reviewer 1</text>
+            <text x="458" y="114" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">THINKING TIER</text>
+
+            <!-- Reviewer 2 -->
+            <rect x="386" y="104" width="145" height="52" rx="6" fill="#FBFAF4" stroke="#7C3AED" stroke-opacity="0.6" />
+            <rect x="386" y="104" width="145" height="3" rx="1.5" fill="#7C3AED" />
+            <text x="458" y="129" font-family="JetBrains Mono,monospace" font-size="11.5" fill="#14110C" text-anchor="middle">Reviewer 2</text>
+            <text x="458" y="144" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">THINKING TIER</text>
+
+            <!-- Reviewer 3 -->
+            <rect x="386" y="134" width="145" height="52" rx="6" fill="#FBFAF4" stroke="#7C3AED" stroke-opacity="0.6" />
+            <rect x="386" y="134" width="145" height="3" rx="1.5" fill="#7C3AED" />
+            <text x="458" y="159" font-family="JetBrains Mono,monospace" font-size="11.5" fill="#14110C" text-anchor="middle">Reviewer 3</text>
+            <text x="458" y="174" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">THINKING TIER</text>
+
+            <!-- reviewer → batch synthesis collect lines -->
+            <line x1="531" y1="100" x2="559" y2="130" stroke="#14110C" stroke-width="1" />
+            <line x1="531" y1="130" x2="559" y2="130" stroke="#14110C" stroke-width="1" />
+            <line x1="531" y1="160" x2="559" y2="130" stroke="#14110C" stroke-width="1" />
+
+            <!-- ── Batch synthesis ── -->
+            <rect x="562" y="104" width="148" height="52" rx="6" fill="#FBFAF4" stroke="#14110C" />
+            <text x="636" y="128" font-family="JetBrains Mono,monospace" font-size="11.5" fill="#14110C" text-anchor="middle">Batch complete</text>
+            <text x="636" y="143" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">LEARNINGS INJECTED</text>
+
+            <!-- batch → next-batch arrow -->
+            <line x1="710" y1="130" x2="738" y2="130" stroke="#14110C" stroke-width="1" />
+            <polygon points="738,126.5 744,130 738,133.5" fill="#14110C" />
+
+            <!-- ── Next batch ── -->
+            <rect x="746" y="104" width="114" height="52" rx="6" fill="#ECE7D7" stroke="#14110C" stroke-dasharray="4 3" />
+            <text x="803" y="128" font-family="JetBrains Mono,monospace" font-size="11.5" fill="#14110C" text-anchor="middle">Next batch</text>
+            <text x="803" y="143" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">WITH LEARNINGS</text>
+
+            <!-- annotation: parallel where independent -->
+            <line x1="160" y1="196" x2="290" y2="196" stroke="#14110C" stroke-width="0.75" stroke-dasharray="3 3" />
+            <text x="225" y="208" font-size="9" fill="#6B6456" text-anchor="middle" letter-spacing="0.04em">parallel where independent</text>
+
+            <!-- verdict layer -->
+            <text x="458" y="208" font-size="8.5" fill="#6B6456" text-anchor="middle">each reviewer returns a verdict</text>
+            <rect x="378" y="216" width="68" height="20" rx="4" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.55" />
+            <text x="412" y="229" font-size="8" fill="#14B8A6" text-anchor="middle">✓ APPROVE</text>
+            <rect x="452" y="216" width="158" height="20" rx="4" fill="#FBFAF4" stroke="#EF4444" stroke-opacity="0.5" />
+            <text x="531" y="229" font-size="8" fill="#EF4444" text-anchor="middle">✗ NEEDS_REVISION → retry once</text>
+
+            <!-- review-tiers band -->
+            <rect x="0" y="256" width="860" height="30" rx="4" fill="#ECE7D7" stroke="#C9C2AE" stroke-dasharray="3 3" />
+            <text x="430" y="270" font-size="9" fill="#6B6456" text-anchor="middle">per-batch reviewers run L1–L2 spot-checks · the final integration reviewer (thinking-tier) runs once over the cumulative diff</text>
+            <text x="430" y="282" font-size="8.5" fill="#6B6456" text-anchor="middle">batch-N+1 workers receive batch-N discoveries via automatic learning injection</text>
+
+          </svg>
+        </div>
+      </div>
+
+      <p class="wr-explainer">
+        Per-batch worker-tier reviewers handle L1&ndash;L2 spot-checks on small diffs. The final integration reviewer (thinking-tier) runs once at the end over the cumulative diff. Batch-2 workers receive batch-1 discoveries via automatic learning injection &mdash; so later batches always know what earlier batches found.
+      </p>
+    </div>
+  </section>
+
+  <hr style="margin-top: var(--section-gap);" />
+
+  <!-- ── Sub-phase decomposition ──────────────────────────────────────── -->
+  <section id="sub-phases" aria-labelledby="sp-heading">
+    <div class="container">
+      <p class="section-label">Sub-phase decomposition</p>
+      <h2 id="sp-heading">Every non-trivial phase fans into named sub-phases.</h2>
+      <p>
+        DOCTRINE &sect;12.2: each Step that can be parallelized decomposes into numbered sub-phases (Step 2a, 2b, 2c&hellip;). Each sub-phase runs independent workers in parallel and ends with its own worker-tier reviewer. The per-batch and final integration reviews still run on top &mdash; review happens at every granularity.
+      </p>
+
+      <div class="sp-diagram-wrap" role="img" aria-label="Sub-phase fan-out: Step 2 splits into sub-phases 2a, 2b, and 2c. Each sub-phase has two parallel workers and its own worker-tier reviewer. All sub-phase outputs converge into the batch synthesis.">
+        <div class="sp-svg-wrap">
+          <svg viewBox="0 0 900 310" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;" font-family="Hanken Grotesk,sans-serif">
+
+            <!-- Step 2 parent -->
+            <rect x="0" y="129" width="110" height="52" rx="6" fill="#FBFAF4" stroke="#7C3AED" stroke-opacity="0.55" />
+            <rect x="0" y="129" width="110" height="3" rx="1.5" fill="#7C3AED" />
+            <text x="55" y="153" font-family="JetBrains Mono,monospace" font-size="12.5" fill="#14110C" text-anchor="middle">Step 2</text>
+            <text x="55" y="169" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">CURRENT PHASE</text>
+
+            <!-- fan-out lines to 2a/2b/2c rows -->
+            <line x1="110" y1="155" x2="136" y2="59"  stroke="#14110C" stroke-width="1" />
+            <line x1="110" y1="155" x2="136" y2="155" stroke="#14110C" stroke-width="1" />
+            <line x1="110" y1="155" x2="136" y2="251" stroke="#14110C" stroke-width="1" />
+
+            <!-- ── Sub-phase 2a ── (y=34) -->
+            <!-- sub-phase label -->
+            <text x="144" y="30" font-size="8" letter-spacing="0.1em" fill="#7C3AED" text-anchor="start">STEP 2a</text>
+
+            <!-- workers 2a -->
+            <rect x="138" y="34" width="104" height="46" rx="5" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.55" />
+            <rect x="138" y="34" width="104" height="2.5" rx="1.25" fill="#14B8A6" />
+            <text x="190" y="56" font-family="JetBrains Mono,monospace" font-size="10" fill="#14110C" text-anchor="middle">Worker A1</text>
+            <text x="190" y="70" font-size="7.5" fill="#6B6456" text-anchor="middle">Surface map</text>
+
+            <rect x="248" y="34" width="104" height="46" rx="5" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.55" />
+            <rect x="248" y="34" width="104" height="2.5" rx="1.25" fill="#14B8A6" />
+            <text x="300" y="56" font-family="JetBrains Mono,monospace" font-size="10" fill="#14110C" text-anchor="middle">Worker A2</text>
+            <text x="300" y="70" font-size="7.5" fill="#6B6456" text-anchor="middle">Surface map</text>
+
+            <!-- arrow to reviewer 2a -->
+            <line x1="352" y1="57" x2="374" y2="57" stroke="#14110C" stroke-width="1" />
+            <polygon points="374,53.5 380,57 374,60.5" fill="#14110C" />
+
+            <!-- reviewer 2a -->
+            <rect x="382" y="34" width="130" height="46" rx="5" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.45" />
+            <rect x="382" y="34" width="130" height="2.5" rx="1.25" fill="#14B8A6" stroke-opacity="0.45" />
+            <text x="447" y="56" font-family="JetBrains Mono,monospace" font-size="10" fill="#14110C" text-anchor="middle">Reviewer 2a</text>
+            <text x="447" y="70" font-size="7.5" fill="#6B6456" text-anchor="middle">WORKER TIER</text>
+
+            <!-- ── Sub-phase 2b ── (y=130) -->
+            <text x="144" y="126" font-size="8" letter-spacing="0.1em" fill="#7C3AED" text-anchor="start">STEP 2b</text>
+
+            <rect x="138" y="130" width="104" height="46" rx="5" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.55" />
+            <rect x="138" y="130" width="104" height="2.5" rx="1.25" fill="#14B8A6" />
+            <text x="190" y="152" font-family="JetBrains Mono,monospace" font-size="10" fill="#14110C" text-anchor="middle">Worker B1</text>
+            <text x="190" y="166" font-size="7.5" fill="#6B6456" text-anchor="middle">Semantic index</text>
+
+            <rect x="248" y="130" width="104" height="46" rx="5" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.55" />
+            <rect x="248" y="130" width="104" height="2.5" rx="1.25" fill="#14B8A6" />
+            <text x="300" y="152" font-family="JetBrains Mono,monospace" font-size="10" fill="#14110C" text-anchor="middle">Worker B2</text>
+            <text x="300" y="166" font-size="7.5" fill="#6B6456" text-anchor="middle">Semantic index</text>
+
+            <line x1="352" y1="153" x2="374" y2="153" stroke="#14110C" stroke-width="1" />
+            <polygon points="374,149.5 380,153 374,156.5" fill="#14110C" />
+
+            <rect x="382" y="130" width="130" height="46" rx="5" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.45" />
+            <rect x="382" y="130" width="130" height="2.5" rx="1.25" fill="#14B8A6" stroke-opacity="0.45" />
+            <text x="447" y="152" font-family="JetBrains Mono,monospace" font-size="10" fill="#14110C" text-anchor="middle">Reviewer 2b</text>
+            <text x="447" y="166" font-size="7.5" fill="#6B6456" text-anchor="middle">WORKER TIER</text>
+
+            <!-- ── Sub-phase 2c ── (y=226) -->
+            <text x="144" y="222" font-size="8" letter-spacing="0.1em" fill="#7C3AED" text-anchor="start">STEP 2c</text>
+
+            <rect x="138" y="226" width="104" height="46" rx="5" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.55" />
+            <rect x="138" y="226" width="104" height="2.5" rx="1.25" fill="#14B8A6" />
+            <text x="190" y="248" font-family="JetBrains Mono,monospace" font-size="10" fill="#14110C" text-anchor="middle">Worker C1</text>
+            <text x="190" y="262" font-size="7.5" fill="#6B6456" text-anchor="middle">Convention scan</text>
+
+            <rect x="248" y="226" width="104" height="46" rx="5" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.55" />
+            <rect x="248" y="226" width="104" height="2.5" rx="1.25" fill="#14B8A6" />
+            <text x="300" y="248" font-family="JetBrains Mono,monospace" font-size="10" fill="#14110C" text-anchor="middle">Worker C2</text>
+            <text x="300" y="262" font-size="7.5" fill="#6B6456" text-anchor="middle">Convention scan</text>
+
+            <line x1="352" y1="249" x2="374" y2="249" stroke="#14110C" stroke-width="1" />
+            <polygon points="374,245.5 380,249 374,252.5" fill="#14110C" />
+
+            <rect x="382" y="226" width="130" height="46" rx="5" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.45" />
+            <rect x="382" y="226" width="130" height="2.5" rx="1.25" fill="#14B8A6" stroke-opacity="0.45" />
+            <text x="447" y="248" font-family="JetBrains Mono,monospace" font-size="10" fill="#14110C" text-anchor="middle">Reviewer 2c</text>
+            <text x="447" y="262" font-size="7.5" fill="#6B6456" text-anchor="middle">WORKER TIER</text>
+
+            <!-- converge lines from reviewers to batch synthesis -->
+            <line x1="512" y1="57"  x2="554" y2="155" stroke="#14110C" stroke-width="1" />
+            <line x1="512" y1="153" x2="554" y2="155" stroke="#14110C" stroke-width="1" />
+            <line x1="512" y1="249" x2="554" y2="155" stroke="#14110C" stroke-width="1" />
+
+            <!-- Batch synthesis -->
+            <rect x="556" y="129" width="148" height="52" rx="6" fill="#FBFAF4" stroke="#14110C" />
+            <text x="630" y="153" font-family="JetBrains Mono,monospace" font-size="11.5" fill="#14110C" text-anchor="middle">Step 2 synthesis</text>
+            <text x="630" y="168" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">AGGREGATED OUTPUT</text>
+
+            <!-- → per-batch reviewer -->
+            <line x1="704" y1="155" x2="728" y2="155" stroke="#14110C" stroke-width="1" />
+            <polygon points="728,151.5 734,155 728,158.5" fill="#14110C" />
+
+            <!-- Per-batch reviewer -->
+            <rect x="736" y="129" width="164" height="52" rx="6" fill="#FBFAF4" stroke="#7C3AED" stroke-opacity="0.6" />
+            <rect x="736" y="129" width="164" height="3" rx="1.5" fill="#7C3AED" />
+            <text x="818" y="153" font-family="JetBrains Mono,monospace" font-size="11.5" fill="#14110C" text-anchor="middle">Batch Reviewer</text>
+            <text x="818" y="168" font-size="8" letter-spacing="0.1em" fill="#6B6456" text-anchor="middle">THINKING TIER</text>
+
+          </svg>
+        </div>
+      </div>
+
+      <p class="sp-explainer">
+        Sub-phases cannot be exactly 1 &mdash; they are either atomic-exempt (a single <code>AskUserQuestion</code>, one mechanical step) or they fan into &ge;2 parallel angles. This rule prevents the appearance of parallelism without the substance. Cross-skill references like &ldquo;dispatch Step 2&rdquo; resolve to the sub-phase aggregate, so existing links don&rsquo;t break.
+      </p>
+    </div>
+  </section>
+
+  <hr style="margin-top: var(--section-gap);" />
+
+  <!-- ── Skills ────────────────────────────────────────────────────────── -->
+  <section id="skills" aria-labelledby="skills-heading">
+    <div class="container">
+      <p class="section-label">Skills</p>
+      <h2 id="skills-heading">14 specialized skills. Auto-routing on by default.</h2>
+      <p class="skills-intro">
+        Say the verb — "audit the diff", "debug this test", "scope the new auth flow" — and the orchestrator routes automatically. No <code>/hyperflow:*</code> prefix required in auto mode. <code>amplify</code> is the front door: it rewrites a rough prompt into the strongest version and hands off into the chain. <code>scaffold</code> sets a project up once; the operational utilities <code>status</code>, <code>background</code>, <code>sticky</code>, <code>bridge</code>, and <code>flush</code> run on their own.
+      </p>
+
+      <div class="skills-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Skill</th>
+              <th scope="col">Command</th>
+              <th scope="col">Purpose</th>
+              <th scope="col">Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>scaffold</strong></td>
+              <td><code>/hyperflow:scaffold</code></td>
+              <td>Analyze project, create <code>.hyperflow/</code> cache, install multi-tool shims</td>
+              <td><span class="chain-badge standalone">Standalone</span></td>
+            </tr>
+            <tr>
+              <td><strong>spec</strong></td>
+              <td><code>/hyperflow:spec</code></td>
+              <td>Multi-dimensional analysis + alternatives — refuses to code before approval; auto-chains to scope</td>
+              <td><span class="chain-badge starter">Chain starter</span></td>
+            </tr>
+            <tr>
+              <td><strong>scope</strong></td>
+              <td><code>/hyperflow:scope</code></td>
+              <td>Decompose into parallel worker subtasks; writes task file; auto-chains to dispatch</td>
+              <td><span class="chain-badge starter">Chain starter</span></td>
+            </tr>
+            <tr>
+              <td><strong>dispatch</strong></td>
+              <td><code>/hyperflow:dispatch</code></td>
+              <td>Dispatch parallel workers + thinking-tier reviews + final integration review; endpoint of the chain</td>
+              <td><span class="chain-badge endpoint">Endpoint</span></td>
+            </tr>
+            <tr>
+              <td><strong>amplify</strong></td>
+              <td><code>/hyperflow:amplify</code></td>
+              <td>Rewrite a rough prompt into the strongest version — domain persona standards + project rules, scored against an 8-dimension rubric, then a handoff into the chain</td>
+              <td><span class="chain-badge standalone">Standalone</span></td>
+            </tr>
+            <tr>
+              <td><strong>trace</strong></td>
+              <td><code>/hyperflow:trace</code></td>
+              <td>Systematic 5-Whys + hypothesis testing — never patches symptoms</td>
+              <td><span class="chain-badge standalone">Standalone</span></td>
+            </tr>
+            <tr>
+              <td><strong>audit</strong></td>
+              <td><code>/hyperflow:audit</code></td>
+              <td>L1 quick &rarr; L5 exhaustive review on changes, files, or PRs</td>
+              <td><span class="chain-badge standalone">Standalone</span></td>
+            </tr>
+            <tr>
+              <td><strong>deploy</strong></td>
+              <td><code>/hyperflow:deploy</code></td>
+              <td>Lint, typecheck, build, tests, security sweep, commit, release, push (push always asks)</td>
+              <td><span class="chain-badge standalone">Standalone</span></td>
+            </tr>
+            <tr>
+              <td><strong>cache</strong></td>
+              <td><code>/hyperflow:cache</code></td>
+              <td>Memory CRUD — show, search, add, edit, prune, archive, clear, stats, migrate, compact</td>
+              <td><span class="chain-badge standalone">Standalone</span></td>
+            </tr>
+            <tr>
+              <td><strong>status</strong></td>
+              <td><code>/hyperflow:status</code></td>
+              <td>Read-only snapshot — version, profile freshness, memory count, live per-task progress + ETA</td>
+              <td><span class="chain-badge standalone">Standalone</span></td>
+            </tr>
+            <tr>
+              <td><strong>background</strong></td>
+              <td><code>/hyperflow:background</code></td>
+              <td>List, show, cancel, prune task-level background agents fired by other skills</td>
+              <td><span class="chain-badge standalone">Standalone</span></td>
+            </tr>
+            <tr>
+              <td><strong>sticky</strong></td>
+              <td><code>/hyperflow:sticky</code></td>
+              <td><code>on</code> / <code>auto</code> / <code>off</code> / <code>status</code> — per-project auto-routing mode</td>
+              <td><span class="chain-badge standalone">Standalone</span></td>
+            </tr>
+            <tr>
+              <td><strong>bridge</strong></td>
+              <td><code>/hyperflow:bridge</code></td>
+              <td>Embed portable doctrine subset into <code>CLAUDE.md</code> so rules apply in Desktop, web, and IDE surfaces</td>
+              <td><span class="chain-badge standalone">Standalone</span></td>
+            </tr>
+            <tr>
+              <td><strong>flush</strong></td>
+              <td><code>/hyperflow:flush</code></td>
+              <td>Manually flush a deferred-commit queue from a prior or crashed chain</td>
+              <td><span class="chain-badge standalone">Standalone</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <hr style="margin-top: var(--section-gap);" />
+
+  <!-- ── Adaptive flow profiles ───────────────────────────────────────── -->
+  <section id="flow-profiles" aria-labelledby="fp-heading">
+    <div class="container">
+      <p class="section-label">Adaptive flow profiles</p>
+      <h2 id="fp-heading">Triage picks the profile. Workers run at the right depth.</h2>
+      <p class="profiles-intro">
+        A 5-line edit gets <code>fast</code> (1 worker, inline review, &le;30k tokens) &mdash; not a 300k deep run. The triage call classifies <code>{ complexity, scope, risk, types, ambiguity }</code> before any worker fires. A triage reviewer validates the classification before it propagates downstream. Profiles upgrade mid-flight on <code>ESCALATE:</code>; they downgrade when research shows the task is simpler than expected.
+      </p>
+
+      <div class="skills-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Profile</th>
+              <th scope="col">Use when</th>
+              <th scope="col">Workers</th>
+              <th scope="col">Reviews</th>
+              <th scope="col">Budget</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>fast</code></td>
+              <td>Trivial single-file, reversible, low-ambiguity</td>
+              <td>1</td>
+              <td>Inline self-review</td>
+              <td>&le;30k</td>
+            </tr>
+            <tr>
+              <td><code>standard</code></td>
+              <td>Simple/moderate, 2&ndash;5 files</td>
+              <td>1&ndash;2</td>
+              <td>1 batch reviewer</td>
+              <td>&le;100k</td>
+            </tr>
+            <tr>
+              <td><code>deep</code></td>
+              <td>Complex / cross-cutting / system-wide</td>
+              <td>3+</td>
+              <td>Per-batch + final integration</td>
+              <td>300k</td>
+            </tr>
+            <tr>
+              <td><code>research</code></td>
+              <td>Unknown territory, library or code evaluation</td>
+              <td>3+ searchers</td>
+              <td>Inline</td>
+              <td>&le;80k</td>
+            </tr>
+            <tr>
+              <td><code>creative</code></td>
+              <td>UI/UX exploration, design-dominant</td>
+              <td>1&ndash;2</td>
+              <td>1 reviewer</td>
+              <td>&le;150k</td>
+            </tr>
+            <tr>
+              <td><code>scientific</code></td>
+              <td>Correctness-critical, numerical or proof work</td>
+              <td>2&ndash;3 + TDD</td>
+              <td>Multi-level L1&ndash;L5</td>
+              <td>300k</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="profiles-note">
+        Pass <code>--thorough</code> to disable speed patterns (parallel sibling drafts, batched reviews, step skipping) for high-risk runs. Profile is visible in <code>/hyperflow:status</code>.
+      </p>
+    </div>
+  </section>
+
+  <hr style="margin-top: var(--section-gap);" />
+
+  <!-- ── Specialist personas ───────────────────────────────────────────── -->
+  <section id="personas" aria-labelledby="personas-heading">
+    <div class="container">
+      <p class="section-label">Specialist personas</p>
+      <h2 id="personas-heading">15 composable expert personas. Stitched per task.</h2>
+      <p class="personas-intro">
+        Every task is tagged with one or more types. The orchestrator stitches matching persona blocks into each worker prompt so every worker receives expert-level guidance for the exact work in front of it. A user-auth task tagged <code>[api, db, security]</code> gets all three personas composed in priority order inside a single prompt.
+      </p>
+
+      <div class="persona-groups" role="list" aria-label="15 specialist personas in four categories: Foundational, Cross-cutting, Workflow, and Surface">
+        <div class="persona-group" role="listitem">
+          <div class="persona-group-label">Foundational</div>
+          <div class="persona-chips">
+            <span class="persona-chip">architect</span>
+            <span class="persona-chip">frontend</span>
+            <span class="persona-chip">ui</span>
+            <span class="persona-chip">api</span>
+            <span class="persona-chip">db</span>
+          </div>
+        </div>
+        <div class="persona-group" role="listitem">
+          <div class="persona-group-label">Cross-cutting</div>
+          <div class="persona-chips">
+            <span class="persona-chip">security</span>
+            <span class="persona-chip">scientific</span>
+            <span class="persona-chip">performance</span>
+          </div>
+        </div>
+        <div class="persona-group" role="listitem">
+          <div class="persona-group-label">Workflow</div>
+          <div class="persona-chips">
+            <span class="persona-chip">refactor</span>
+            <span class="persona-chip">bugfix</span>
+            <span class="persona-chip">test</span>
+            <span class="persona-chip">research</span>
+          </div>
+        </div>
+        <div class="persona-group" role="listitem">
+          <div class="persona-group-label">Surface</div>
+          <div class="persona-chips">
+            <span class="persona-chip">creative</span>
+            <span class="persona-chip">devops</span>
+            <span class="persona-chip">docs</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="personas-note">
+        Personas compose by priority: <code>security</code> is stitched first so its constraints frame every other decision; <code>creative</code> is stitched last so divergent exploration adapts to structural choices above it.
+      </p>
+    </div>
+  </section>
+
+  <hr style="margin-top: var(--section-gap);" />
+
+  <!-- ── Project memory ────────────────────────────────────────────────── -->
+  <section id="memory" aria-labelledby="memory-heading">
+    <div class="container">
+      <p class="section-label">Project memory</p>
+      <h2 id="memory-heading">Persistent learnings. Local, version-controllable, never mixed across repos.</h2>
+      <p class="memory-intro">
+        Memory lives at <code>.hyperflow/memory/</code> &mdash; plain markdown, committed with the project, never uploaded. Hyperflow reads only tag-matched entries at session start and injects them into worker prompts automatically. Three tiers control injection cost.
+      </p>
+
+      <!-- Memory tier diagram -->
+      <div class="memory-diagram-wrap" role="img" aria-label="Three memory tiers: hot (amber, always injected), warm (tag-matched injection), cold (on demand only). All feed into worker prompt at runtime.">
+        <div class="memory-svg-wrap">
+          <svg viewBox="0 0 760 214" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;" font-family="Hanken Grotesk,sans-serif">
+
+            <!-- injection note -->
+            <text x="458" y="26" font-size="8.5" fill="#6B6456" text-anchor="middle">only tag-matched entries are injected — injection cost stays bounded</text>
+
+            <!-- session start -->
+            <rect x="0" y="44" width="110" height="58" rx="6" fill="#FBFAF4" stroke="#14110C" />
+            <text x="55" y="70" font-family="JetBrains Mono,monospace" font-size="11" fill="#14110C" text-anchor="middle">session</text>
+            <text x="55" y="85" font-size="7.5" fill="#6B6456" text-anchor="middle">reads memory/</text>
+            <line x1="110" y1="73" x2="136" y2="73" stroke="#14110C" stroke-width="1.25" />
+            <polygon points="136,69.5 142,73 136,76.5" fill="#14110C" />
+
+            <!-- Hot tier -->
+            <rect x="144" y="44" width="148" height="58" rx="6" fill="#FBFAF4" stroke="#F59E0B" stroke-opacity="0.7" />
+            <rect x="144" y="44" width="148" height="4" rx="2" fill="#F59E0B" />
+            <text x="218" y="71" font-family="JetBrains Mono,monospace" font-size="12" fill="#14110C" text-anchor="middle">hot</text>
+            <text x="218" y="86" font-size="7.5" letter-spacing="0.08em" fill="#6B6456" text-anchor="middle">ALWAYS INJECTED &middot; #hot</text>
+            <text x="218" y="118" font-size="8" fill="#B45309" text-anchor="middle">&le; 7 days</text>
+
+            <!-- Warm tier -->
+            <rect x="300" y="44" width="148" height="58" rx="6" fill="#FBFAF4" stroke="#F59E0B" stroke-opacity="0.4" />
+            <rect x="300" y="44" width="148" height="4" rx="2" fill="#F59E0B" opacity="0.55" />
+            <text x="374" y="71" font-family="JetBrains Mono,monospace" font-size="12" fill="#14110C" text-anchor="middle">warm</text>
+            <text x="374" y="86" font-size="7.5" letter-spacing="0.08em" fill="#6B6456" text-anchor="middle">TAG-MATCHED</text>
+            <text x="374" y="118" font-size="8" fill="#6B6456" text-anchor="middle">8&ndash;30 days</text>
+
+            <!-- Cold tier -->
+            <rect x="456" y="44" width="148" height="58" rx="6" fill="#ECE7D7" stroke="#14110C" stroke-dasharray="4 3" />
+            <text x="530" y="71" font-family="JetBrains Mono,monospace" font-size="12" fill="#14110C" text-anchor="middle">cold</text>
+            <text x="530" y="86" font-size="7.5" letter-spacing="0.08em" fill="#6B6456" text-anchor="middle">ON DEMAND</text>
+            <text x="530" y="118" font-size="8" fill="#6B6456" text-anchor="middle">30+ days, compressed</text>
+
+            <!-- converge to worker prompt -->
+            <line x1="292" y1="73" x2="624" y2="73" stroke="#14110C" stroke-width="1" stroke-dasharray="4 3" opacity="0.5" />
+            <line x1="448" y1="73" x2="624" y2="73" stroke="#14110C" stroke-width="1" stroke-dasharray="4 3" opacity="0.5" />
+            <line x1="604" y1="73" x2="624" y2="73" stroke="#14110C" stroke-width="1.25" />
+            <polygon points="624,69.5 630,73 624,76.5" fill="#14110C" />
+
+            <!-- Worker prompt node -->
+            <rect x="632" y="44" width="128" height="58" rx="6" fill="#FBFAF4" stroke="#14B8A6" stroke-opacity="0.7" />
+            <rect x="632" y="44" width="128" height="4" rx="2" fill="#14B8A6" />
+            <text x="696" y="71" font-family="JetBrains Mono,monospace" font-size="10.5" fill="#14110C" text-anchor="middle">Worker prompt</text>
+            <text x="696" y="86" font-size="7.5" letter-spacing="0.08em" fill="#6B6456" text-anchor="middle">AT RUNTIME</text>
+
+            <!-- auto-written files -->
+            <text x="0" y="151" font-size="8.5" fill="#6B6456">auto-written by the chain:</text>
+            <rect x="142" y="140" width="186" height="18" rx="3" fill="#FBFAF4" stroke="#C9C2AE" />
+            <text x="150" y="152" font-family="JetBrains Mono,monospace" font-size="8" fill="#14110C">anti-patterns.md</text>
+            <text x="256" y="152" font-size="7.5" fill="#B45309">hot · audit</text>
+            <rect x="338" y="140" width="216" height="18" rx="3" fill="#FBFAF4" stroke="#C9C2AE" />
+            <text x="346" y="152" font-family="JetBrains Mono,monospace" font-size="8" fill="#14110C">project-decisions.md</text>
+            <text x="480" y="152" font-size="7.5" fill="#6B6456">spec-tier · spec</text>
+
+            <!-- persistence band -->
+            <rect x="0" y="176" width="760" height="30" rx="4" fill="#ECE7D7" stroke="#C9C2AE" stroke-dasharray="3 3" />
+            <text x="380" y="190" font-size="8.5" fill="#6B6456" text-anchor="middle">committed with the repo · never uploaded · never mixed across projects</text>
+            <text x="380" y="201" font-size="8" fill="#6B6456" text-anchor="middle">hot always loads · warm matches tags · cold stays on disk until requested</text>
+
+          </svg>
+        </div>
+      </div>
+
+      <!-- Auto-written files -->
+      <div class="memory-auto-files">
+        <div class="memory-auto-header">Auto-written by the chain</div>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">File</th>
+              <th scope="col">Tier</th>
+              <th scope="col">Written by</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>anti-patterns.md</code></td>
+              <td>Hot</td>
+              <td><code>/hyperflow:audit</code></td>
+              <td>Recurring findings (max 3 per run, deduped, self-compacting) &mdash; injected into every worker every session</td>
+            </tr>
+            <tr>
+              <td><code>project-decisions.md</code></td>
+              <td>Spec-tier</td>
+              <td><code>/hyperflow:spec</code></td>
+              <td>Structural answers from Smart Questions &mdash; prevents re-asking questions the codebase already answered</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <hr style="margin-top: var(--section-gap);" />
+
+  <!-- ── Failure recovery ──────────────────────────────────────────────── -->
+  <section id="failure-recovery" aria-labelledby="fr-heading">
+    <div class="container">
+      <p class="section-label">Failure recovery</p>
+      <h2 id="fr-heading">Retry. Escalate. Abort. Never silently swallow.</h2>
+      <p class="fr-intro">
+        Every failure class has an explicit three-step policy. Worker error, malformed output, quality gate failure &mdash; all handled the same way, in every skill, with no improvisation. Three cumulative aborts across all batches halts the chain and surfaces the full failure trail.
+      </p>
+
+      <!-- Status line formats -->
+      <div class="fr-policy">
+        <div class="fr-policy-header">Real-time observability &mdash; status line formats</div>
+        <div class="fr-status-block">
+          <span class="fr-retry">[retry 1/3 &middot; Implementer &middot; tool-error]</span><br />
+          <span class="fr-retry">[retry 2/3 &middot; Writer &middot; malformed-output]</span><br />
+          <span class="fr-escalate">[escalate &rarr; thinking-tier &middot; Searcher &middot; timeout]</span><br />
+          <span class="fr-abort">[abort &middot; Reviewer &middot; 5xx &middot; chain budget 2/3]</span>
+        </div>
+      </div>
+
+      <!-- Policy rules -->
+      <div class="fr-rule-list">
+        <div class="fr-rule">
+          <div class="fr-rule-name">Worker error</div>
+          <div class="fr-rule-desc">Retry once with identical prompt &rarr; escalate to thinking-tier (with prior-attempt block injected) &rarr; abort batch on third failure</div>
+        </div>
+        <div class="fr-rule">
+          <div class="fr-rule-name">Malformed output</div>
+          <div class="fr-rule-desc">Retry with violation note (expected Y, got X, conform to schema) &rarr; escalate tier &rarr; abort</div>
+        </div>
+        <div class="fr-rule">
+          <div class="fr-rule-name">NEEDS_REVISION</div>
+          <div class="fr-rule-desc">Retry worker once with reviewer findings injected &rarr; on second NEEDS_REVISION, surface as partial and continue &mdash; no third dispatch</div>
+        </div>
+        <div class="fr-rule">
+          <div class="fr-rule-name">Quality gate</div>
+          <div class="fr-rule-desc">Retry gate once (clear caches) &rarr; surface exact stderr to user and halt push. Never <code>--no-verify</code>. Never auto-fix silently &mdash; user dispatches the fix</div>
+        </div>
+        <div class="fr-rule">
+          <div class="fr-rule-name">Security violation</div>
+          <div class="fr-rule-desc">Halt immediately with <code>SECURITY_VIOLATION:</code> &mdash; bypasses all retry logic, no auto-continue</div>
+        </div>
+        <div class="fr-rule">
+          <div class="fr-rule-name">Chain budget</div>
+          <div class="fr-rule-desc">3 cumulative aborts across all batches and sub-phases &rarr; chain itself aborts and prints the full failure trail</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr style="margin-top: var(--section-gap);" />
+
+  <!-- ── Worked examples ───────────────────────────────────────────────── -->
+  <section id="examples" aria-labelledby="examples-heading">
+    <div class="container">
+      <p class="section-label">Examples</p>
+      <h2 id="examples-heading">Four flows. From quick fix to ambiguous design.</h2>
+      <p class="examples-intro">
+        These are representative transcripts showing how the orchestrator selects a profile, fans out workers, and routes through review. Labels follow the output-style spec: bold for thinking-tier, plain for worker-tier.
+      </p>
+
+      <div class="examples-grid">
+
+        <!-- Implementation -->
+        <div class="example-card">
+          <div class="example-header">
+            <span class="example-title">Implementation</span>
+            <span class="example-profile-badge">standard profile</span>
+          </div>
+          <div class="example-body">
+            <span class="ex-cmd">/hyperflow:scope "Add debounced search bar to dashboard"</span><br /><br />
+            <span class="ex-dim">  Triage    standard flow &middot; 2 files &middot; ambiguity 0.1</span><br />
+            <span class="ex-dim">  Scope     Searchers map dashboard + hooks surface</span><br />
+            <span class="ex-dim">            Decompose: SearchBar + useDebounce + wire up</span><br /><br />
+            <span class="ex-worker">  Worker 1  Implementer &mdash; SearchBar component</span>&nbsp;&nbsp;<span class="ex-dim">&#x250C;</span><br />
+            <span class="ex-worker">  Worker 2  Implementer &mdash; useDebounce hook</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="ex-dim">&#x251C; parallel</span><br /><br />
+            <span class="ex-thinking">  Reviewer  batch review L1&ndash;L2 &mdash; worker tier</span><br />
+            <span class="ex-worker">  Worker    wires SearchBar into Dashboard</span><br />
+            <span class="ex-thinking">  Reviewer  final integration &mdash; thinking tier</span>
+          </div>
+        </div>
+
+        <!-- Design (ambiguous) -->
+        <div class="example-card">
+          <div class="example-header">
+            <span class="example-title">Design &mdash; ambiguous scope</span>
+            <span class="example-profile-badge">deep profile</span>
+          </div>
+          <div class="example-body">
+            <span class="ex-cmd">/hyperflow:spec "I need a notification system"</span><br /><br />
+            <span class="ex-dim">  Triage    deep flow &middot; ambiguity 0.7</span><br />
+            <span class="ex-worker">  Searcher  context + codebase scan (Step 2a/2b)</span><br />
+            <span class="ex-thinking">  Analyst   6-dim analysis (Step 3)</span><br />
+            <span class="ex-dim">            Smart Questions (post-analysis, floor 2)</span><br />
+            <span class="ex-dim">            2 approaches &rarr; you pick</span><br />
+            <span class="ex-dim">            Design &rarr; section approval</span><br /><br />
+            <span class="ex-dim">  Scope     (auto) map &rarr; pre-elections</span><br />
+            <span class="ex-dim">  Dispatch  (auto) workers + reviews + gate</span>
+          </div>
+        </div>
+
+        <!-- Debugging -->
+        <div class="example-card">
+          <div class="example-header">
+            <span class="example-title">Debugging</span>
+            <span class="example-profile-badge">deep profile</span>
+          </div>
+          <div class="example-body">
+            <span class="ex-cmd">/hyperflow:trace "Tests failing after auth refactor"</span><br /><br />
+            <span class="ex-thinking">  Debugger  5-Whys &middot; 3 independent broken files &mdash; thinking tier</span><br /><br />
+            <span class="ex-worker">  Searcher  auth-middleware.test.ts</span>&nbsp;&nbsp;<span class="ex-dim">&#x250C;</span><br />
+            <span class="ex-worker">  Searcher  login-flow.test.ts</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="ex-dim">&#x251C; parallel</span><br />
+            <span class="ex-worker">  Searcher  session-handler.test.ts</span>&nbsp;&nbsp;&nbsp;<span class="ex-dim">&#x2514;</span><br /><br />
+            <span class="ex-worker">  Implementer  root-cause fix</span><br />
+            <span class="ex-worker">  Writer       regression test</span><br />
+            <span class="ex-thinking">  Reviewer     validates fix + test &mdash; thinking tier</span>
+          </div>
+        </div>
+
+        <!-- Quick task -->
+        <div class="example-card">
+          <div class="example-header">
+            <span class="example-title">Quick task</span>
+            <span class="example-profile-badge">fast profile</span>
+          </div>
+          <div class="example-body">
+            <span class="ex-cmd">/hyperflow:scope "Rename Button to PrimaryButton"</span><br /><br />
+            <span class="ex-dim">  Triage    fast flow &middot; 1 file &middot; ambiguity 0.0</span><br /><br />
+            <span class="ex-worker">  Implementer  rename + update all imports</span><br />
+            <span class="ex-thinking">  Reviewer     inline self-review (fast) &mdash; worker tier</span><br /><br />
+            <span class="ex-dim">  Done. No batch reviewer needed at this depth.</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr style="margin-top: var(--section-gap);" />
+
+  <!-- ── The 10 Layers ─────────────────────────────────────────────────── -->
+  <section id="layers" aria-labelledby="layers-heading">
+    <div class="container">
+      <p class="section-label">Orchestration layers</p>
+      <h2 id="layers-heading">10 composable layers.</h2>
+      <p class="layers-intro">
+        Every chain skill declares which layers it exercises. The layer stack is non-negotiable — removing any layer breaks the orchestration contract.
+      </p>
+
+      <div class="skills-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Layer</th>
+              <th scope="col">Name</th>
+              <th scope="col">Summary</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <span class="layer-num">L0</span>
+              </td>
+              <td>
+                <span class="layer-color-dot" style="background:#14110C;"></span>Project Analysis
+              </td>
+              <td>Cache tech stack and conventions in <code>.hyperflow/</code></td>
+            </tr>
+            <tr>
+              <td><span class="layer-num">L0.5</span></td>
+              <td>
+                <span class="layer-color-dot" style="background:#7C3AED;"></span>Task Triage
+              </td>
+              <td>Classify the task (types, complexity, risk, ambiguity, flow profile, personas) before any worker fires</td>
+            </tr>
+            <tr>
+              <td><span class="layer-num">L1</span></td>
+              <td>
+                <span class="layer-color-dot" style="background:#7C3AED;"></span>Autonomy
+              </td>
+              <td>Zero confirmations, minimal output, silent recovery</td>
+            </tr>
+            <tr>
+              <td><span class="layer-num">L2</span></td>
+              <td>
+                <span class="layer-color-dot" style="background:#7C3AED;"></span>Model Routing
+              </td>
+              <td>Configurable thinking/worker per provider + priority chain</td>
+            </tr>
+            <tr>
+              <td><span class="layer-num">L3</span></td>
+              <td>
+                <span class="layer-color-dot" style="background:#14B8A6;"></span>Orchestrator
+              </td>
+              <td>Decompose &rarr; parallel dispatch &rarr; review &rarr; synthesize</td>
+            </tr>
+            <tr>
+              <td><span class="layer-num">L4</span></td>
+              <td>
+                <span class="layer-color-dot" style="background:#7C3AED;"></span>Brainstorming
+              </td>
+              <td>Design exploration + approval before implementation</td>
+            </tr>
+            <tr>
+              <td><span class="layer-num">L5</span></td>
+              <td>
+                <span class="layer-color-dot" style="background:#14B8A6;"></span>Quality Gates
+              </td>
+              <td>Automated lint / typecheck / tests after every review</td>
+            </tr>
+            <tr>
+              <td><span class="layer-num">L6</span></td>
+              <td>
+                <span class="layer-color-dot" style="background:#F59E0B;"></span>Project Memory
+              </td>
+              <td>Persistent learnings in <code>.hyperflow/memory/</code> — project-scoped, tagged, tiered</td>
+            </tr>
+            <tr>
+              <td><span class="layer-num">L7</span></td>
+              <td>
+                <span class="layer-color-dot" style="background:#14B8A6;"></span>Task Templates
+              </td>
+              <td>Pre-built decomposition: CRUD, API, UI, migration, refactor, debug</td>
+            </tr>
+            <tr>
+              <td><span class="layer-num">L8</span></td>
+              <td>
+                <span class="layer-color-dot" style="background:#3B82F6;"></span>Git Workflow
+              </td>
+              <td>Auto-branch creation, auto-commit after approval — never auto-push without consent</td>
+            </tr>
+            <tr>
+              <td><span class="layer-num">L9</span></td>
+              <td>
+                <span class="layer-color-dot" style="background:#EF4444;"></span>Security
+              </td>
+              <td>Prompt-injected blocklists for sensitive files and destructive commands</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <hr style="margin-top: var(--section-gap);" />
+
+  <!-- ── Providers ──────────────────────────────────────────────────────── -->
+  <section id="providers" aria-labelledby="providers-heading">
+    <div class="container">
+      <p class="section-label">Providers</p>
+      <h2 id="providers-heading">One config. Auto-detected.</h2>
+      <p class="providers-intro">
+        Provider is detected at session start from environment variables and folder presence. Override any model in <code>~/.hyperflow/config.json</code> or switch mid-session.
+      </p>
+
+      <div class="providers-grid">
+        <div class="provider-card">
+          <div class="provider-name">Claude Code</div>
+          <div class="provider-model-row">
+            <span class="provider-tier-label badge-thinking" style="font-family:var(--font-sans);">Thinking</span>
+            <span class="provider-model-name">Opus 4.7</span>
+          </div>
+          <div class="provider-model-row">
+            <span class="provider-tier-label badge-worker" style="font-family:var(--font-sans);">Worker</span>
+            <span class="provider-model-name">Sonnet 4.6</span>
+          </div>
+        </div>
+        <div class="provider-card">
+          <div class="provider-name">OpenCode</div>
+          <div class="provider-model-row">
+            <span class="provider-tier-label badge-thinking" style="font-family:var(--font-sans);">Thinking</span>
+            <span class="provider-model-name">Claude Opus 4.7</span>
+          </div>
+          <div class="provider-model-row">
+            <span class="provider-tier-label badge-worker" style="font-family:var(--font-sans);">Worker</span>
+            <span class="provider-model-name">Sonnet 4.6</span>
+          </div>
+        </div>
+        <div class="provider-card">
+          <div class="provider-name">Antigravity</div>
+          <div class="provider-model-row">
+            <span class="provider-tier-label badge-thinking" style="font-family:var(--font-sans);">Thinking</span>
+            <span class="provider-model-name">Gemini 3 Pro</span>
+          </div>
+          <div class="provider-model-row">
+            <span class="provider-tier-label badge-worker" style="font-family:var(--font-sans);">Worker</span>
+            <span class="provider-model-name">Gemini 3.5 Flash</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr style="margin-top: var(--section-gap);" />
+
+  <!-- ── Install ────────────────────────────────────────────────────────── -->
+  <section id="install" aria-labelledby="install-heading">
+    <div class="container">
+      <p class="section-label">Install</p>
+      <h2 id="install-heading">Direct from GitHub — verified and live.</h2>
+      <p class="install-intro">
+        The GitHub marketplace path ships every fix the day it lands. Official Anthropic marketplace ingestion is pending; use the direct path today.
+      </p>
+
+      <!-- Claude Code -->
+      <div class="install-block">
+        <div class="install-block-header">
+          <span class="install-block-title">Claude Code (terminal)</span>
+          <button
+            class="copy-btn"
+            aria-label="Copy Claude Code install commands to clipboard"
+            onclick="copyBlock('block-cc', this)"
+          >copy</button>
+        </div>
+        <div class="install-code" id="block-cc" aria-label="Claude Code install commands">
+          <span class="comment"># Step 1 — add the marketplace source</span><br />
+          claude plugin marketplace add Mohammed-Abdelhady/hyperflow<br />
+          <br />
+          <span class="comment"># Step 2 — install the plugin</span><br />
+          claude plugin install hyperflow@hyperflow-marketplace
+        </div>
+      </div>
+
+      <!-- Codex -->
+      <div class="install-block">
+        <div class="install-block-header">
+          <span class="install-block-title">Codex App &nbsp;·&nbsp; CLI</span>
+          <button
+            class="copy-btn"
+            aria-label="Copy Codex install commands to clipboard"
+            onclick="copyBlock('block-codex', this)"
+          >copy</button>
+        </div>
+        <div class="install-code" id="block-codex" aria-label="Codex install commands">
+          <span class="comment"># Step 1 — add the marketplace source</span><br />
+          codex plugin marketplace add Mohammed-Abdelhady/hyperflow<br />
+          <br />
+          <span class="comment"># Step 2 — install the plugin</span><br />
+          codex plugin add hyperflow@hyperflow-marketplace
+        </div>
+      </div>
+
+      <!-- OpenCode / Antigravity -->
+      <div class="install-block">
+        <div class="install-block-header">
+          <span class="install-block-title">OpenCode &nbsp;·&nbsp; Antigravity</span>
+          <button
+            class="copy-btn"
+            aria-label="Copy OpenCode / Antigravity install command to clipboard"
+            onclick="copyBlock('block-oc', this)"
+          >copy</button>
+        </div>
+        <div class="install-code" id="block-oc" aria-label="OpenCode and Antigravity install command">
+          <span class="comment"># Auto-detects your tool and walks you through setup</span><br />
+          curl -fsSL https://raw.githubusercontent.com/Mohammed-Abdelhady/hyperflow/main/install.sh | bash
+        </div>
+      </div>
+
+      <!-- First run -->
+      <div class="install-block">
+        <div class="install-block-header">
+          <span class="install-block-title">First run</span>
+        </div>
+        <div class="install-code">
+          <span class="comment"># Set up a new project (builds .hyperflow/ cache)</span><br />
+          /hyperflow:scaffold<br />
+          <br />
+          <span class="comment"># Start the full chain from a feature description</span><br />
+          /hyperflow:spec "add user auth with login page and middleware"<br />
+          <br />
+          <span class="comment"># Or enter at scope if the approach is already clear</span><br />
+          /hyperflow:scope "add debounced search to the dashboard"
+        </div>
+      </div>
+
+      <p class="install-note">
+        Hyperflow runs locally in <strong>Codex App/CLI</strong>, Claude Code CLI, OpenCode CLI, or Antigravity. Claude Code Desktop and claude.ai web still need the portable CLAUDE.md fallback because they do not load terminal plugins.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────────────────────────── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-left">
+        <a href="#hero" class="footer-wordmark">Hyperflow</a>
+        <span class="footer-meta">v4.22.0 &nbsp;·&nbsp; MIT License</span>
+      </div>
+      <div class="footer-links">
+        <a href="installation.html">Install</a>
+        <a href="orchestration.html">Orchestration</a>
+        <a href="providers.html">Providers</a>
+        <a href="model-routing.html">Routing</a>
+        <a href="https://github.com/Mohammed-Abdelhady/hyperflow" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/Mohammed-Abdelhady/hyperflow/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── Clipboard JS (progressive enhancement) ─────────────────────────── -->
+  <script>
+    function copyCmd(id, btn) {
+      const text = document.getElementById(id).textContent.trim();
+      navigator.clipboard.writeText(text).then(function () {
+        btn.setAttribute('data-copied', 'true');
+        btn.textContent = 'copied';
+        setTimeout(function () {
+          btn.removeAttribute('data-copied');
+          btn.textContent = 'copy';
+        }, 2000);
+      }).catch(function () {
+        // silent — clipboard API unavailable
+      });
+    }
+
+    function copyBlock(id, btn) {
+      var el = document.getElementById(id);
+      // Extract text, stripping comment lines that start with #
+      var lines = el.innerText.split('\n');
+      var code = lines
+        .map(function (l) { return l.trimEnd(); })
+        .filter(function (l) { return l !== ''; })
+        .join('\n');
+      navigator.clipboard.writeText(code).then(function () {
+        btn.setAttribute('data-copied', 'true');
+        btn.textContent = 'copied';
+        setTimeout(function () {
+          btn.removeAttribute('data-copied');
+          btn.textContent = 'copy';
+        }, 2000);
+      }).catch(function () {
+        // silent
+      });
+    }
+  </script>
+
+</body>
+</html>
